@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Castanho</title>
+</head>
+
+<body>
+
+ <header class="header">
+
+  <div class="nav-row">
+
+    <div class="burger" onclick="document.body.classList.toggle('nav-open')">
+      ☰
+    </div>
+
+    <nav class="nav-left">
+      <a href="#startseite">STARTSEITE</a>
+      <a href="#speisekarte">SPEISEKARTE</a>
+    </nav>
+
+    <h1 class="logo">
+    CASTANHO
+    <span>mediterrane Küche</span>
+    </h1>
+
+    <nav class="nav-right">
+      <a href="#unser-wein">UNSER WEIN</a>
+      <a href="#standort">STANDORT</a>
+    </nav>
+
+  </div>
+</header>
+
+
+  <section id="startseite" class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <h1>WILLKOMMEN BEIM CASTANHO</h1>
+      <p>Portugiesisches Restaurant in Eichenau</p>
+
+      <div class="hero-buttons">
+        <a href="#call-highlight" class="btn primary">JETZT BESTELLEN</a>
+        <a href="#call-highlight" class="btn secondary">TISCH RESERVIEREN</a>
+
+      </div>
+    </div>
+  </section>
+
+  <section id = "specials" class="special-section">
+    <h2 class = "specials-title">UNSERE SPEZIALITÄTEN</h2>
+
+    <div  class="specials-slider">
+
+        <div class="special-item">
+            <img src="images/paella.webp" alt="Paella">
+            <p>Paella</p>
+        </div>
+        <div class="special-item">
+            <img src="images/bacalhauconnatas.webp" alt="Bacalhau con Natas">
+            <p>Bacalhau con Natas</p>
+        </div>
+        <div class="special-item">
+            <img src="images/fettuchini.webp" alt="Fettuchini">
+            <p>Fettuchini</p>
+        </div>
+        <div class="special-item">
+            <img src="images/insalatepescadore.webp" alt="Feijoada">
+            <p>Feijoada</p>
+        </div>
+        <div class="special-item">
+            <img src="images/cataplana.webp" alt="Cataplana">
+            <p>Cataplana</p>
+        </div>
+
+    </div>
+  </section>
+
+ <section id="speisekarte" class="menu-section">
+
+    <!-- VORSPEISEN -->
+    <h2 class="menu-title">VORSPEISEN</h2>
+    <div class="menu-list">
+        <div class="menu-item">
+                <span class="dish">Antipasti della Casa klein – Gemischte Vorspeise</span>
+                <span class="dots"></span>
+                <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+                <span class="dish">Antipasto della Casa groß – Gemischte Vorspeise</span>
+                <span class="dots"></span>
+                <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+                <span class="dish">Carpaccio Cipriani – Rohes Rinderfilet in Scheiben mit Champignons Rucola & Parmesanspänen in Zitronen - Olivenöl</span>
+                <span class="dots"></span>
+                <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Vittelo Tonnato – Fein geschnittenes Kalbsfleisch in Thunfischcreme & Kapern</span>
+            <span class="dots"></span>
+            <span class="price">12,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata di Mare – Meeresfrüchtesalat</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Mozzarella Caprese – Tomaten mit Mozzarella & Basilikum</span>
+            <span class="dots"></span>
+            <span class="price">10,50 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- INSALATE -->
+    <h2 class="menu-title">INSALATE</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Insalata Casa – Gemischter Salat mit Ei, Oliven, Mozzarella, Thunfisch, Peperoni & Vorderschinken</span>
+            <span class="dots"></span>
+            <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata Pastorale – Gemischter Salat mit Schafskäse, Oliven & Peperoni</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata Pescatore – Gemischter Salat mit gegrilltem Fisch</span>
+            <span class="dots"></span>
+            <span class="price">14,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata di Tacchino – Gemischter Salat mit Putenstreifen</span>
+            <span class="dots"></span>
+            <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata di Rucola – Rucola mit Kirschtomaten & Parmesan</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata Mista – Gemischter Salat mit Tomaten, Gurken, Paprika & Karotten</span>
+            <span class="dots"></span>
+            <span class="price">6,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata Pomodoro – Tomatensalat mit Zwiebeln & Basilikum</span>
+            <span class="dots"></span>
+            <span class="price">7,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Insalata Verde – Grüner gemischter Salat</span>
+            <span class="dots"></span>
+            <span class="price">4,00 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- RISOTTO -->
+    <h2 class="menu-title">RISOTTO</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Risotto alla Pescatore – Mit Meeresfrüchten in Tomatensauce</span>
+            <span class="dots"></span>
+            <span class="price">14,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Risotto Funghi – Mit frischen Champignons in Sahnesauce</span>
+            <span class="dots"></span>
+            <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Risotto alla Vegetare – Mit Antipastigemüse & Erbsen in Tomatensauce</span>
+            <span class="dots"></span>
+            <span class="price">11,50 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- PASTA -->
+    <h2 class="menu-title">PASTA</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Spaghetti Scampi – Mit Scampi, Knoblauch & Kirschtomaten</span>
+            <span class="dots"></span>
+            <span class="price">14,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Spaghetti Bolognese – Mit Fleischsauce</span>
+            <span class="dots"></span>
+            <span class="price">9,00 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Spaghetti Aglio – Mit Knoblauch, Peperoncino & Tomaten</span>
+            <span class="dots"></span>
+            <span class="price">9,30 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Spaghetti Carbonara – Mit Speck & Ei in Sahnesauce</span>
+            <span class="dots"></span>
+            <span class="price">9,90 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Spaghetti Pescatora – Mit Meeresfrüchten in Tomatensauce</span>
+            <span class="dots"></span>
+            <span class="price">14,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Tagliatelle Emiliana – Mit Erbsen, Champignons & Vorderschinken</span>
+            <span class="dots"></span>
+            <span class="price">10,30 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Tagliatelle al Salmone – Mit Lachs & rosa Pfeffer</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Penne all’arrabiata – Mit Peperoncino, Knoblauch & Petersilie</span>
+            <span class="dots"></span>
+            <span class="price">9,90 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Penne al Forno – Mit Vorderschinken, Erbsen & Champignons</span>
+            <span class="dots"></span>
+            <span class="price">10,30 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Penne Quattro Formaggi – Mit vier Käsesorten</span>
+            <span class="dots"></span>
+            <span class="price">9,80 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Tortellini Panna e Prosciutto – Mit Vorderschinken in Sahnesauce</span>
+            <span class="dots"></span>
+            <span class="price">9,70 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Lasagne al Forno – Mit Hackfleisch & Béchamel</span>
+            <span class="dots"></span>
+            <span class="price">10,30 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- PIZZA -->
+    <h2 class="menu-title">PIZZA</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Pizza Bianca Verde – Mit Spinat & Gorgonzola</span>
+            <span class="dots"></span>
+            <span class="price">9,80 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Salame – Mit Salami</span>
+            <span class="dots"></span>
+            <span class="price">8,80 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Diavola – Mit scharfer Salami & Peperoni</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Quattro Formaggi – Mit vier Käsesorten</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Tropicale – Mit Vorderschinken & Ananas</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Napoli – Mit Sardellen, Oliven & Kapern</span>
+            <span class="dots"></span>
+            <span class="price">9,30 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Regina – Mit Vorderschinken & Champignons</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Margherita – Mit Käse & Tomatensauce</span>
+            <span class="dots"></span>
+            <span class="price">7,80 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Prosciutto – Mit Vorderschinken</span>
+            <span class="dots"></span>
+            <span class="price">8,80 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Capricciosa – Mit Vorderschinken, Artischocken, Champignons & Oliven</span>
+            <span class="dots"></span>
+            <span class="price">9,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Siciliana – Mit Salami, Sardellen & Oliven</span>
+            <span class="dots"></span>
+            <span class="price">10,00 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Tonno e Cipolla – Mit Thunfisch & Zwiebeln</span>
+            <span class="dots"></span>
+            <span class="price">10,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Frutti di Mare – Mit Meeresfrüchten & Knoblauch</span>
+            <span class="dots"></span>
+            <span class="price">10,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Tutto – Mit Schinken, Salami, Artischocken, Champignons, Peperoni, Paprika & Oliven</span>
+            <span class="dots"></span>
+            <span class="price">10,00 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Pane weiß/rot – Mit Olivenöl / Tomatensauce</span>
+            <span class="dots"></span>
+            <span class="price">4,50 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- PIZZA SPEZIALE -->
+    <h2 class="menu-title">PIZZA SPEZIALE</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Pizza Casa – Ohne Käse, mit Stockfisch, Tomaten & Zwiebeln</span>
+            <span class="dots"></span>
+            <span class="price">11,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Scampi – Mit Scampi, Rucola & Tomaten</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Rucola e Parma – Mit Parmaschinken & Rucola</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Romantica – Mit Tomaten, Mozzarella, Rucola & Parmesan</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Vegetaria – Mit Antipastigemüse, Oliven & Zwiebeln</span>
+            <span class="dots"></span>
+            <span class="price">13,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pizza Roberto – Mit Käse & Zwiebeln unter zweitem Teig</span>
+            <span class="dots"></span>
+            <span class="price">10,50 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- PESCE -->
+    <h2 class="menu-title">PESCE</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Calamari alla Griglia – Großer Tintenfisch vom Grill</span>
+            <span class="dots"></span>
+            <span class="price">16,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Pesce misto – Gemischte Fischplatte</span>
+            <span class="dots"></span>
+            <span class="price">26,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Scampi alla Griglia – Scampi vom Grill</span>
+            <span class="dots"></span>
+            <span class="price">22,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Scampi Diavola – Scampi in scharfer Tomaten-Weißweinsauce</span>
+            <span class="dots"></span>
+            <span class="price">24,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Salmone alla Griglia – Lachs vom Grill</span>
+            <span class="dots"></span>
+            <span class="price">18,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Bacalhau com Natas – Stockfisch mit Kartoffeln in Béchamelsauce</span>
+            <span class="dots"></span>
+            <span class="price">18,50 €</span>
+        </div>
+
+    </div>
+
+
+    <!-- CARNE -->
+    <h2 class="menu-title">CARNE</h2>
+    <div class="menu-list">
+
+        <div class="menu-item">
+            <span class="dish">Cotoletta Milanese – Paniertes Schnitzel mit Pommes</span>
+            <span class="dots"></span>
+            <span class="price">14,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Cotoletta Bolognese – Mit Schinken & Käse überbacken</span>
+            <span class="dots"></span>
+            <span class="price">17,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Scaloppine al Funghi – Kalbsmedaillons mit Champignons</span>
+            <span class="dots"></span>
+            <span class="price">18,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Scaloppine alla Sorrentina – Mit Tomaten & Mozzarella</span>
+            <span class="dots"></span>
+            <span class="price">18,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Saltimbocca alla Romana – Mit Salbei & Parmaschinken</span>
+            <span class="dots"></span>
+            <span class="price">19,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Bitoque a Portuguesa – Rindersteak mit Ei, Reis & Pommes</span>
+            <span class="dots"></span>
+            <span class="price">18,50 €</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="dish">Costata di Manzo – Rumpsteak 250g</span>
+            <span class="dots"></span>
+            <span class="price">21,50 €</span>
+        </div>
+
+
+        <h2 class="menu-title">EXTRAS</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="dish">Knoblauch & scharfe Peperoncino</span>
+                <span class="dots"></span>
+                <span class="price">0,50 €</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Schinken, Salami, Oliven, Paprika, Zwiebeln, Eier, Spinat, Peperoni, Champignons, Rucola etc.</span>
+                <span class="dots"></span>
+                <span class="price">1,50 €</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Käse, Gorgonzola & Tunfisch</span>
+                <span class="dots"></span>
+                <span class="price">2,00 €</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Meeresfrüchte, Parmaschinken, Scampi, Antipastigemüse</span>
+                <span class="dots"></span>
+                <span class="price">2,50 €</span>
+            </div>
+        </div>
+
+
+        <h2 class="menu-title">DESSERTS</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="dish">Tiramisu</span>
+                <span class="dots"></span>
+                <span class="price">6,50 €</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Panna Cotta – mit selbstgemachter Waldbeersoße</span>
+                <span class="dots"></span>
+                <span class="price">6,50 €</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Creme Caramelle</span>
+                <span class="dots"></span>
+                <span class="price">5,50 €</span>
+            </div>
+        </div>
+
+        <h2 class="menu-title" id ="unser-wein">UNSERE PORTUGISISCHEN WEINE</h2>
+        <h2 class="menu-title">ROTWEIN</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="dish">Vale do Viso – Douro</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Adega de Borba – Alentejo</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Encostas de Penalva – Dao </span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Quinta de Serrado – Dao</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Monte Velho – Alentejo</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Duvalley – Douro </span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Serrado Reserva</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Serrado Touriga </span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <h2 class="menu-title">WEIßWEIN</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="dish">Casal Garcia – Vinho Verde</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Adega de Borba – Alentejo</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Serrado Colheita – Dao</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Encostas da Penalva – Dao</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Monte Velho – Alentejo</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Duvalley – Douro</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <h2 class="menu-title">ROSÉWEIN</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="dish">Adega de Penalva – Dao</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Serrado Colheita – Dao</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+            <div class="menu-item">
+                <span class="dish">Adega de Borba – Alentejo</span>
+                <span class="dots"></span>
+                <span class="price">€</span>
+            </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="standort" class="standort-section">
+
+        <h2 class="standort-title">UNSER STANDORT</h2>
+
+        <div class="standort-grid">
+
+        <div class="standort-left">
+            
+            <div class="standort-info">
+                
+               
+    <div class="row">
+        <div>
+            <h3>📍 ADRESSE</h3>
+            <p>Olchinger Str. 8</p>
+            <p>82223 Eichenau</p>
+        </div>
+
+        <div>
+            <h3>📞 Telefon</h3>
+            <a id="call-highlight" href="tel:+49811234567">+49(0)8141/2220524</a>
+        </div>
+
+    </div>
+
+                <div class="line"></div>
+
+                <h3>ÖFFNUNGSZEITEN</h3>
+
+                <div class="opening-times">
+
+                    <div class="day">
+                        <span class="weekday">Mo:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="day">
+                        <span class="weekday">Di:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="day">
+                        <span class="weekday">Mi:</span>
+                        <span class="closed">RUHETAG</span>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="day">
+                        <span class="weekday">Do:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="day">
+                        <span class="weekday">Fr:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="day">
+                        <span class="weekday">Sa:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+                    
+                    <div class="day">
+                        <span class="weekday">So:</span>
+                        <span>11:30 - 14:30 Uhr</span>
+                        <span>& 18:00 - 21:30 Uhr</span>
+                        <div class="line"></div>
+                    </div>
+                    
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="standort-map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2662.676!2d11.323!3d48.183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ddf0c0!2sOlchinger%20Str.%208%2C%2082223%20Eichenau!5e0!3m2!1sde!2sde!4v000000000"
+                allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="impressum.pdf" target="_blank">Impressum</a>
+    <a href="datenschutz.pdf" target="_blank">Datenschutz</a>
+  </div>
+</footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
